@@ -1,0 +1,22 @@
+{
+  "name": "how",
+  "version": "0.0.1",
+  "description": "Human Outreach Writer (HOW): Mensagens para WhatsApp, LinkedIn e e-mail no seu tom, sem cara de IA (com a skill humanizer, de Siqi Chen)",
+  "author": {
+    "name": "felipeleaos"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/felipeleaos/how-human-outreach-writer",
+  "repository": "https://github.com/felipeleaos/how-human-outreach-writer",
+  "keywords": [
+    "writing",
+    "linkedin",
+    "whatsapp",
+    "email",
+    "outreach",
+    "humanizer",
+    "ai-writing",
+    "recruiting"
+  ],
+  "displayName": "Human Outreach Writer"
+}

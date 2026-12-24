@@ -1,0 +1,20 @@
+{
+  "name": "how-human-outreach-writer",
+  "interface": {
+    "displayName": "Human Outreach Writer"
+  },
+  "plugins": [
+    {
+      "name": "how",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

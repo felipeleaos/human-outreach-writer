@@ -1,0 +1,26 @@
+{
+  "name": "how-human-outreach-writer",
+  "owner": {
+    "name": "felipeleaos"
+  },
+  "metadata": {
+    "description": "Writes WhatsApp, LinkedIn and email messages in your tone, in Portuguese, and removes AI-sounding phrases with the humanizer skill by Siqi Chen."
+  },
+  "plugins": [
+    {
+      "name": "how",
+      "source": "./",
+      "description": "Human Outreach Writer (HOW): Mensagens para WhatsApp, LinkedIn e e-mail no seu tom, sem cara de IA (com a skill humanizer, de Siqi Chen)",
+      "keywords": [
+        "writing",
+        "linkedin",
+        "whatsapp",
+        "email",
+        "outreach",
+        "humanizer",
+        "ai-writing",
+        "recruiting"
+      ]
+    }
+  ]
+}

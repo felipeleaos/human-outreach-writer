@@ -1,0 +1,17 @@
+{
+  "fontes": [
+    {
+      "origem": "https://github.com/blader/humanizer",
+      "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+      "autor": "Siqi Chen (blader)",
+      "licenca": "MIT",
+      "itens": [
+        "skills/humanizer"
+      ]
+    }
+  ],
+  "arquivos": {
+    "skills/humanizer/LICENSE-DO-AUTOR.txt": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+    "skills/humanizer/SKILL.md": "c9eeeb780531b412312b4649be974920306daa8676568e1be7ba7fddf33cb5d5"
+  }
+}
